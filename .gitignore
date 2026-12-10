@@ -221,3 +221,10 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Données, modèles et sorties (non versionnés)
+data/
+outputs/
+*.zip
+*.safetensors
+*.bin
